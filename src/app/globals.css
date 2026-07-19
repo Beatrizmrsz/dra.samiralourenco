@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand palette — inspired by @slourencoadv */
+  --navy-950: #0a1830;
+  --navy-900: #112b5b;
+  --navy-800: #1c3a6b;
+  --navy-700: #294a80;
+  --navy-600: #3c5c96;
+
+  --gold-600: #a8813f;
+  --gold-500: #c9a55c;
+  --gold-400: #d9be85;
+  --gold-300: #e8d6ac;
+  --gold-100: #f5eedc;
+
+  --offwhite: #f8f6f1;
+  --ivory: #fbfaf7;
+  --line: #e5e1d8;
+  --ink: #16192a;
+  --slate: #5b6472;
+}
+
+@theme inline {
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-navy-600: var(--navy-600);
+
+  --color-gold-600: var(--gold-600);
+  --color-gold-500: var(--gold-500);
+  --color-gold-400: var(--gold-400);
+  --color-gold-300: var(--gold-300);
+  --color-gold-100: var(--gold-100);
+
+  --color-offwhite: var(--offwhite);
+  --color-ivory: var(--ivory);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-slate: var(--slate);
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", serif;
+  --font-sans: var(--font-inter), "Inter", sans-serif;
+
+  --animate-marquee: marquee 32s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--gold-300);
+  color: var(--navy-950);
+}
+
+/* Thin, refined scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--offwhite);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--navy-700);
+  border-radius: 999px;
+  border: 2px solid var(--offwhite);
+}
+
+/* Reusable texture: faint diagonal grain for dark navy sections */
+.bg-grain-navy {
+  position: relative;
+  background-color: var(--navy-900);
+  background-image:
+    radial-gradient(ellipse 80% 60% at 15% 0%, rgba(201, 165, 92, 0.14), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 100% 100%, rgba(201, 165, 92, 0.08), transparent 60%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
