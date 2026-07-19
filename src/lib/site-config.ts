@@ -10,7 +10,7 @@ export const siteConfig = {
   contact: {
     phoneDisplay: "(61) 99999-9999",
     phoneE164: "+5561999999999",
-    whatsappNumber: "5561999999999",
+    whatsappNumber: "5561981989180",
     email: "contato@slourencoadv.com.br",
   },
 
